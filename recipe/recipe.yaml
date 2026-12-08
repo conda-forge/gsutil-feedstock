@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: gsutil
-  version: "5.38"
+  version: "5.39"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 7dae12a2fdf47ea5af1f0060793ff54d62d37bbe46d9d6a6dbcdd95c8223259c
+  sha256: aa83f2fc942e7a720865ee001204d361e04501ec51a2a623f1ecdedec192277e
 
 build:
   number: 0
@@ -49,7 +49,7 @@ tests:
         - gslib
         - gslib.addlhelp
       pip_check: true
-      python_version: 
+      python_version:
         - ${{ python_min }}.*
         - '*'
   - requirements:
